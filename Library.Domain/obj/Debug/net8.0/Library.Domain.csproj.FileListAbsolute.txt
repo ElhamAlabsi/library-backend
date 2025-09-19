@@ -1,0 +1,14 @@
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.csproj.AssemblyReference.cache
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfoInputs.cache
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.AssemblyInfo.cs
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.csproj.CoreCompileInputs.cache
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\bin\Debug\net8.0\Library.Domain.deps.json
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\bin\Debug\net8.0\Library.Domain.runtimeconfig.json
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\bin\Debug\net8.0\Library.Domain.dll
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\bin\Debug\net8.0\Library.Domain.pdb
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.dll
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\refint\Library.Domain.dll
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.pdb
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\Library.Domain.genruntimeconfig.cache
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Domain\obj\Debug\net8.0\ref\Library.Domain.dll
