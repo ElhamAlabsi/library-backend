@@ -15,3 +15,4 @@ C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Applicat
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Application\obj\Debug\net8.0\ref\Library.Application.dll
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Application\bin\Debug\net8.0\Library.Application.runtimeconfig.json
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Application\obj\Debug\net8.0\Library.Application.genruntimeconfig.cache
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Application\obj\Debug\net8.0\Library.Application.sourcelink.json

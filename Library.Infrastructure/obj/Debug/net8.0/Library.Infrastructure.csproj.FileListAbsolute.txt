@@ -17,3 +17,4 @@ C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Infrastr
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Infrastructure\obj\Debug\net8.0\ref\Library.Infrastructure.dll
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Infrastructure\bin\Debug\net8.0\Library.Application.dll
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Infrastructure\bin\Debug\net8.0\Library.Application.pdb
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.Infrastructure\obj\Debug\net8.0\Library.Infrastructure.sourcelink.json

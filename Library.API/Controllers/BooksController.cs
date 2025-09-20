@@ -4,6 +4,8 @@ using Library.Application.Services;
 using Microsoft.AspNetCore.Mvc;
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using Library.Application.Interfaces;
+
 
 namespace Library.API.Controllers
 {
@@ -12,10 +14,12 @@ namespace Library.API.Controllers
     public class BooksController : ControllerBase
     {
         private readonly BookService _bookService;
+        private readonly IBookAdoNetRepository _bookAdoNetRepository;
 
-        public BooksController(BookService bookService)
+        public BooksController(BookService bookService, IBookAdoNetRepository bookAdoNetRepository)
         {
             _bookService = bookService;
+            _bookAdoNetRepository = bookAdoNetRepository;
         }
 
         [HttpGet]
@@ -42,10 +46,8 @@ namespace Library.API.Controllers
                 Author = createBookDto.Author,
                 Year = createBookDto.Year
             };
-
             var createdBook = await _bookService.AddBookAsync(book, createBookDto.CategoryIds);
             var bookDto = await _bookService.GetBookByIdAsync(createdBook.Id);
-
             return CreatedAtAction(nameof(GetBook), new { id = createdBook.Id }, bookDto);
         }
 
@@ -54,6 +56,14 @@ namespace Library.API.Controllers
         {
             var updatedBook = await _bookService.UpdateBookAsync(id, updateDto);
             return updatedBook == null ? NotFound() : Ok(updatedBook);
+        }
+
+        // NEW: ADO.NET + Stored Procedure endpoint
+        [HttpGet("with-categories-sp")]
+        public async Task<ActionResult<IEnumerable<BookWithCategoriesDto>>> GetBooksWithCategoriesStoredProcedure()
+        {
+            var books = await _bookAdoNetRepository.GetAllBooksWithCategoriesAsync();
+            return Ok(books);
         }
 
 

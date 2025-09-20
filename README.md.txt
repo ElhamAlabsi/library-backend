@@ -1,64 +1,60 @@
-#  Library Frontend
+# Library Management System - Backend
 
-An Angular application for managing **Books & Categories**, connected to the Library Backend API.
+.NET Core Web API for managing books and categories with Clean Architecture.
 
+## Tech Stack
+- .NET Core Web API
+- Entity Framework Core + ADO.NET
+- SQL Server/LocalDB
+- Clean Architecture (DDD, Repository Pattern)
+- Swagger Documentation
 
+## Features
+- Books CRUD operations
+- Categories CRUD operations
+- Many-to-many relationship (Books ↔ Categories)
+- ADO.NET with Stored Procedures
 
-##  Requirements
+## Setup
 
-* Node.js (v18 or later)
-* Angular CLI (v16 or later)
-
-
-
-##  Getting Started
-
-1. Clone the repository:
-
+1. **Clone & Navigate**
    ```bash
-   git clone https://github.com/USERNAME/library-frontend.git
-   cd library-frontend
+   git clone https://github.com/ElhamAlabsi/library-backend.git
+   cd library-backend
    ```
 
-2. Install dependencies:
+2. **Update Connection String** in `appsettings.json`
+   ```json
+   "DefaultConnection": "Data Source=(localdb)\\MSSQLLocalDB;Database=LibraryDB;Integrated Security=True;Trust Server Certificate=True;Encrypt=False;"
+   ```
 
+3. **Create Database**
    ```bash
-   npm install
-   ```
+   dotnet ef database update
+-*   ```
 
-3. Update the API URL in your service files (e.g., `book.service.ts`, `category.service.ts`) to match your backend:
-
-   ```ts
-   private apiUrl = 'http://localhost:5157/api/books';
-   ```
-
-4. Run the application:
-
+4. **Run**
    ```bash
-   ng serve
+   dotnet run
    ```
 
-   Open [http://localhost:4200](http://localhost:4200) in your browser.
+5. **Access API**: `https://localhost:5001/swagger`
 
----
+## API Endpoints
+- `GET/POST/PUT/DELETE /api/books` - Books management
+- `GET/POST/PUT/DELETE /api/categories` - Categories management
+- `GET /api/books/with-categories-sp` - ADO.NET + Stored Procedure
 
-##  Features
+## Time Estimation and Actual Time Spent:
 
-* View all books with categories
-* Add, edit, and delete books
-* Add and delete categories
-* Prevent deleting a category if it has associated books
+Estimated Time: ~40 hours
+Actual Time Spent: 45 hours
 
-
-##  Tech Stack
-
-* Angular 16+
-* TypeScript
-* Bootstrap / Tailwind (depending on your UI setup)
-* HttpClient for API calls
+## Challenges Faced
+- Integrating Angular frontend with .NET backend services.
+- Implementing ADO.NET with stored procedures.
 
 
-##  Notes
 
-* Ensure the backend is running before using the frontend.
-* API base URL can be configured in `environment.ts`.
+## AI Tools Used
+- Used AI-powered tools for guidance and debugging (ChatGPT, Claude AI). No chat history included.

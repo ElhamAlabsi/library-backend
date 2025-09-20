@@ -26,6 +26,8 @@ builder.Services.AddDbContext<LibraryDbContext>(options =>
 // Register Repositories
 builder.Services.AddScoped<IBookRepository, BookRepository>();
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
+// Register ADO.NET Repository
+builder.Services.AddScoped<IBookAdoNetRepository, BookAdoNetRepository>();
 
 // Register Services
 builder.Services.AddScoped<BookService, BookService>();

@@ -181,3 +181,4 @@ C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.API\bin\
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.API\bin\Debug\net8.0\LibraryManagementSystem.exe
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.API\bin\Debug\net8.0\LibraryManagementSystem.dll
 C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.API\bin\Debug\net8.0\LibraryManagementSystem.pdb
+C:\Users\elham\LibraryManagementBackend\LibraryManagementSystem\Library.API\obj\Debug\net8.0\Library.API.sourcelink.json
