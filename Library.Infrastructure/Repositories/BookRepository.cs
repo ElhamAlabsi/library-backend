@@ -50,13 +50,12 @@ namespace Library.Infrastructure.Repositories
 
         public async Task<Book> UpdateAsync(Book book, List<int> categoryIds)
         {
-            // Update book properties
+            // Updatebook 
             _context.Entry(book).State = EntityState.Modified;
 
-            // Handle categories - remove old, add new
             await _context.BookCategories
                 .Where(bc => bc.BookId == book.Id)
-                .ExecuteDeleteAsync(); // EF 7+ feature
+                .ExecuteDeleteAsync(); 
 
             if (categoryIds?.Any() == true)
             {

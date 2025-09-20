@@ -34,3 +34,7 @@ appsettings.Production.json
 # Others
 *.log
 .vscode/
+
+.vs/
+bin/
+obj/

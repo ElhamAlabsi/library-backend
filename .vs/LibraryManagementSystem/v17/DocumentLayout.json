@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:library.infrastructure\\repositories\\bookadonetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\elham\\librarymanagementbackend\\librarymanagementsystem\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{26A3037D-24CC-4154-BCD8-AF7BFBE16AE5}|Library.API\\Library.API.csproj|c:\\users\\elham\\librarymanagementbackend\\librarymanagementsystem\\library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26A3037D-24CC-4154-BCD8-AF7BFBE16AE5}|Library.API\\Library.API.csproj|solutionrelative:library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,10 +47,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\elham\\librarymanagementbackend\\librarymanagementsystem\\library.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:library.infrastructure\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\elham\\librarymanagementbackend\\librarymanagementsystem\\library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|solutionrelative:library.infrastructure\\repositories\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{66422F57-DE05-444F-AB28-4A5CCCD573CD}|Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\elham\\librarymanagementbackend\\librarymanagementsystem\\library.infrastructure\\migrations\\20250916130208_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -148,7 +148,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "xapjmlz5..sql",
               "DocumentMoniker": "C:\\Users\\elham\\AppData\\Local\\Temp\\xapjmlz5..sql",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\xapjmlz5..sql",
@@ -159,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.API\\Program.cs",
               "RelativeDocumentMoniker": "Library.API\\Program.cs",
@@ -171,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.API\\appsettings.json",
               "RelativeDocumentMoniker": "Library.API\\appsettings.json",
@@ -189,14 +189,14 @@
               "RelativeDocumentMoniker": "Library.Infrastructure\\Repositories\\BookAdoNetRepository.cs",
               "ToolTip": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\BookAdoNetRepository.cs",
               "RelativeToolTip": "Library.Infrastructure\\Repositories\\BookAdoNetRepository.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-20T00:48:49.396Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "BooksController.cs",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.API\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "Library.API\\Controllers\\BooksController.cs",
@@ -208,7 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "e5hgsfeh..sql",
               "DocumentMoniker": "C:\\Users\\elham\\AppData\\Local\\Temp\\e5hgsfeh..sql",
               "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\e5hgsfeh..sql",
@@ -219,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "TextFile.sql",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.API\\DatabaseScripts\\TextFile.sql",
               "RelativeDocumentMoniker": "Library.API\\DatabaseScripts\\TextFile.sql",
@@ -230,7 +230,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 1,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "RelativeToolTip": "Library.Infrastructure\\Repositories\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:53:02.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "BookWithCategoriesDto.cs",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Application\\DTOs\\BookWithCategoriesDto.cs",
               "RelativeDocumentMoniker": "Library.Application\\DTOs\\BookWithCategoriesDto.cs",
@@ -242,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "SQLQuery1.sql",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\SQLQuery1.sql",
               "RelativeDocumentMoniker": "SQLQuery1.sql",
@@ -253,7 +266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Library.API.csproj",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.API\\Library.API.csproj",
               "RelativeDocumentMoniker": "Library.API\\Library.API.csproj",
@@ -314,18 +327,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "BookRepository.cs",
-              "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\BookRepository.cs",
-              "RelativeDocumentMoniker": "Library.Infrastructure\\Repositories\\BookRepository.cs",
-              "ToolTip": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\BookRepository.cs",
-              "RelativeToolTip": "Library.Infrastructure\\Repositories\\BookRepository.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T13:53:02.76Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\elham\\LibraryManagementBackend\\LibraryManagementSystem\\Library.Infrastructure\\Repositories\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "Library.Infrastructure\\Repositories\\CategoryRepository.cs",

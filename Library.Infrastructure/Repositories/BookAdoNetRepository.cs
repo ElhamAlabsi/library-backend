@@ -20,7 +20,7 @@ namespace Library.Infrastructure.Repositories
             var booksDict = new Dictionary<int, BookWithCategoriesDto>();
 
             using (var connection = new SqlConnection(_connectionString))
-            using (var command = new SqlCommand("GetBooksWithCategories", connection)) // ✅ تأكدي من اسم SP
+            using (var command = new SqlCommand("GetBooksWithCategories", connection)) 
             {
                 command.CommandType = CommandType.StoredProcedure;
 
